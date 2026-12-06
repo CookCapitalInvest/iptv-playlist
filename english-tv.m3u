@@ -16,8 +16,6 @@ https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8
 https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
 #EXTINF:-1 tvg-name="Fox Sports News" group-title="Sports" tvg-logo="https://i.imgur.com/FhMQrJk.png",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1 tvg-name="Racing.com" group-title="Sports" tvg-logo="https://i.imgur.com/Q55HX1O.png",Racing.com
-https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8
 #EXTINF:-1 tvg-name="Sky Racing 1" group-title="Sports" tvg-logo="https://i.imgur.com/Hf0EiaW.png",Sky Racing 1
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-name="Fight Network" group-title="Sports" tvg-logo="https://i.imgur.com/vlKPZHR.png",Fight Network
@@ -56,6 +54,8 @@ https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports+ Georgia" group-title="Sports" tvg-logo="https://i.imgur.com/ZtoZQUV.png",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
+#EXTINF:-1 tvg-name="F1 Channel" group-title="Sports" tvg-logo="https://i.imgur.com/cjXzWsI.png",F1 Channel
+https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 #EXTINF:-1 tvg-name="Setanta Sports 1 Eurasia" group-title="Sports" tvg-logo="https://i.imgur.com/zlJK7ca.png",Setanta Sports 1 Eurasia
 http://stream.mcquack.net/234/index.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 2 Eurasia" group-title="Sports" tvg-logo="https://i.imgur.com/ouHunnK.png",Setanta Sports 2 Eurasia
@@ -202,6 +202,8 @@ https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 http://stream.mcquack.net/313/index.m3u8
 #EXTINF:-1 tvg-name="Sky Sports F1" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",Sky Sports F1
 https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Football" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",Sky Sports Football
+https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
 #EXTINF:-1 tvg-name="Sky Sports News" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",Sky Sports News
 https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
 #EXTINF:-1 tvg-name="Sky Sports NFL" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",Sky Sports NFL
@@ -2549,6 +2551,8 @@ http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 http://103.148.210.190:8000/play/a0s8/index.m3u8
 #EXTINF:-1 tvg-name="HBO Asia Taiwan" group-title="Movies" tvg-logo="https://freem3u.xyz/static/images/global/hbo.png",HBO Asia Taiwan
 http://125.227.210.55:1003/VideoInput/play.ts
+#EXTINF:-1 tvg-name="KCM" group-title="Movies" tvg-logo="https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-name="TVCARiB Cinema" group-title="Movies" tvg-logo="https://i.imgur.com/fvGlwKo.png",TVCARiB Cinema
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino" group-title="Movies" tvg-logo="https://i.imgur.com/io0WAkA.png",Viasat Kino
@@ -3082,6 +3086,8 @@ https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 #EXTINF:-1 tvg-name="90s Kids TV 2" group-title="Kids" tvg-logo="https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png",90s Kids TV 2
 https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
+#EXTINF:-1 tvg-name="Adult Swim Primal" group-title="Kids" tvg-logo="https://i.imgur.com/fRysIrL.png",Adult Swim Primal
+https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
 #EXTINF:-1 tvg-name="ANIME x HIDIVE" group-title="Kids" tvg-logo="https://i.imgur.com/v0BlxCa.png",ANIME x HIDIVE
 https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
 #EXTINF:-1 tvg-name="Avatar: A lenda de Aang" group-title="Kids" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",Avatar: A lenda de Aang
@@ -3150,6 +3156,8 @@ https://cdn12.178.indevs.in/163189/dreamworks
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-name="Forever Kids" group-title="Kids" tvg-logo="https://i.imgur.com/deeQqYZ.png",Forever Kids
 https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
+#EXTINF:-1 tvg-name="Free Stuff" group-title="Kids" tvg-logo="https://31u.duckdns.org/logo",Free Stuff
+https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Garfield and Friends" group-title="Kids" tvg-logo="https://i.imgur.com/evzfe9C.png",Garfield and Friends
 https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
 #EXTINF:-1 tvg-name="Garfield and Friends" group-title="Kids" tvg-logo="https://i.imgur.com/evzfe9C.png",Garfield and Friends
@@ -3836,6 +3844,8 @@ https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 #EXTINF:-1 tvg-name="Star 101 FM (KNUT Guam)" group-title="Music" tvg-logo="https://star101.gu/images/fb_icon.jpg",Star 101 FM (KNUT Guam)
 https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
+#EXTINF:-1 tvg-name="CTV" group-title="Music" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",CTV
+https://stream.ottlive.co.in/ctv/index.m3u8
 #EXTINF:-1 tvg-name="Fame95 FM" group-title="Music" tvg-logo="https://i.imgur.com/n3PUxes.png",Fame95 FM
 https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-name="Fame95 FM" group-title="Music" tvg-logo="https://i.imgur.com/n3PUxes.png",Fame95 FM
@@ -4615,6 +4625,8 @@ https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_st
 https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Guadalupe Media" group-title="Other" tvg-logo="https://i.imgur.com/EfaOwRE.png",Guadalupe Media
 https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
+#EXTINF:-1 tvg-name="Guadalupe Media" group-title="Other" tvg-logo="https://i.imgur.com/EfaOwRE.png",Guadalupe Media
+https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
 #EXTINF:-1 tvg-name="3ABN Canada" group-title="Other" tvg-logo="https://i.imgur.com/U99CsEc.png",3ABN Canada
 https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8
 #EXTINF:-1 tvg-name="Amazing Discoveries TV" group-title="Other" tvg-logo="https://i.imgur.com/I0oPFTj.png",Amazing Discoveries TV
