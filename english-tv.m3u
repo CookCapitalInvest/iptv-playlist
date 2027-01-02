@@ -108,10 +108,8 @@ https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fuel
 https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="FUEL TV" group-title="Sports" tvg-logo="https://i.imgur.com/I8mviBy.png",FUEL TV
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 tvg-name="beIN Sports 2 France" group-title="Sports" tvg-logo="https://i.imgur.com/vUJZSvs.png",beIN Sports 2 France
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-#EXTINF:-1 tvg-name="beIN Sports English 2" group-title="Sports" tvg-logo="https://i.imgur.com/dWNbCyx.png",beIN Sports English 2
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-name="beIN Sports" group-title="Sports" tvg-logo="https://i.imgur.com/RLrMBlm.png",beIN Sports
+http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8
 #EXTINF:-1 tvg-name="AntenaPlay Events" group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",AntenaPlay Events
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 #EXTINF:-1 tvg-name="AntenaPlay Events" group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",AntenaPlay Events
@@ -166,8 +164,22 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 #EXTINF:-1 tvg-name="RugbyPass TV" group-title="Sports",RugbyPass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-name="Sky Sports Main Event" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png",Sky Sports Main Event
-http://94.130.33.171:8089/115/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Cricket" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports F1" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Football" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Golf" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png",Sky Sports Golf
+http://15.204.22.117:80/stream/839/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports News" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports NFL" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports Racing" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png",Sky Sports Racing
+http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sports+" group-title="Sports" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",Sky Sports+
+http://15.204.22.117/stream/1531/index.m3u8
 #EXTINF:-1 tvg-name="Strongman Champions League" group-title="Sports" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png",Strongman Champions League
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Strongman Champions League" group-title="Sports" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png",Strongman Champions League
@@ -176,6 +188,14 @@ https://rightsboosterltd-scl-1-dk.samsung.wurl.tv/playlist.m3u8
 https://rightsboosterltd-scl-1-fi.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="talkSPORT" group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 1" group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",TNT Sports 1
+http://57.128.184.116:80/stream/729/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 2" group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",TNT Sports 2
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 3" group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",TNT Sports 3
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports 4" group-title="Sports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",TNT Sports 4
+http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 tvg-name="30A Golf Kingdom" group-title="Sports" tvg-logo="https://i.imgur.com/Lv53nh4.png",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-name="ACC Digital Network" group-title="Sports" tvg-logo="https://i.imgur.com/V6Kaqha.png",ACC Digital Network
@@ -436,8 +456,6 @@ https://unbeaten-tcl.amagi.tv/playlist.m3u8
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-name="USA Network" group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 tvg-name="Willow" group-title="Sports" tvg-logo="https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",Willow
-https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-name="Willow Sports" group-title="Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",Willow Sports
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-name="Willow Sports" group-title="Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",Willow Sports
@@ -1176,6 +1194,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 #EXTINF:-1 tvg-name="XPTV2" group-title="Entertainment" tvg-logo="https://i.imgur.com/74Z8ATB.png",XPTV2
 https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
+#EXTINF:-1 tvg-name="Zenith" group-title="Entertainment" tvg-logo="https://znth.tv/images/logo.png",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-name="Zenith" group-title="Entertainment" tvg-logo="https://znth.tv/images/logo.png",Zenith
+https://live.azenagroup.com/zenith/index.m3u8
 #EXTINF:-1 tvg-name="AP TV" group-title="Entertainment" tvg-logo="https://i.imgur.com/Oky18bX.png",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="OTV" group-title="Entertainment" tvg-logo="https://pbs.twimg.com/profile_images/1034118312437919744/emeWo-ag_400x400.jpg",OTV
@@ -1208,8 +1230,6 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Iris HD" group-title="Entertainment" tvg-logo="https://i.imgur.com/ZLnSLh4.png",Iris HD
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
-#EXTINF:-1 tvg-name="MTV" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",MTV
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-name="NHK World Premium" group-title="Entertainment" tvg-logo="https://i.imgur.com/4ESi2La.png",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-name="Asia TV" group-title="Entertainment" tvg-logo="https://saddlebrown-jellyfish-181801.hostingersite.com/ATV-logo.png",Asia TV
@@ -1230,12 +1250,10 @@ https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/in
 http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 #EXTINF:-1 tvg-name="American Crime Channel" group-title="Entertainment" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png",American Crime Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104
-#EXTINF:-1 tvg-name="Discovery Channel HD" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",Discovery Channel HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
-#EXTINF:-1 tvg-name="Diva" group-title="Entertainment" tvg-logo="https://i.imgur.com/bgBZgW0.png",Diva
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
-#EXTINF:-1 tvg-name="E! HD" group-title="Entertainment" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ef/E%21_2022_%28Scarlet%29.svg/revision/latest?cb=20260709150437",E! HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",Discovery Channel
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
+#EXTINF:-1 tvg-name="Diva SD" group-title="Entertainment" tvg-logo="https://i.imgur.com/bgBZgW0.png",Diva SD
+https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 #EXTINF:-1 tvg-name="Sci Fi" group-title="Entertainment" tvg-logo="https://i.imgur.com/FPumwfg.png",Sci Fi
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 #EXTINF:-1 tvg-name="KC2" group-title="Entertainment" tvg-logo="https://i.imgur.com/PsYPzNc.png",KC2
@@ -1490,20 +1508,10 @@ https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 #EXTINF:-1 tvg-name="4seven" group-title="Entertainment" tvg-logo="https://i.imgur.com/Fpaxyop.png",4seven
 http://94.130.33.171:8089/29/index.m3u8
-#EXTINF:-1 tvg-name="5Action" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png",5Action
-http://94.130.33.171:8089/54/index.m3u8
-#EXTINF:-1 tvg-name="5Drama" group-title="Entertainment" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",5Drama
-http://94.130.33.171:8089/33/index.m3u8
-#EXTINF:-1 tvg-name="5STAR" group-title="Entertainment" tvg-logo="https://i.imgur.com/PI11s9s.png",5STAR
-http://94.130.33.171:8089/31/index.m3u8
-#EXTINF:-1 tvg-name="5USA" group-title="Entertainment" tvg-logo="https://i.imgur.com/Pi7so2l.png",5USA
-http://94.130.33.171:8089/32/index.m3u8
 #EXTINF:-1 tvg-name="BBC Drama Classics" group-title="Entertainment" tvg-logo="https://i.imgur.com/HctHhLL.png",BBC Drama Classics
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC First Romania" group-title="Entertainment" tvg-logo="https://i.imgur.com/UBoBYUI.png",BBC First Romania
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
-#EXTINF:-1 tvg-name="BBC First Romania" group-title="Entertainment" tvg-logo="https://i.imgur.com/UBoBYUI.png",BBC First Romania
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
 #EXTINF:-1 tvg-name="BBC First Turkiye" group-title="Entertainment" tvg-logo="https://i.imgur.com/UBoBYUI.png",BBC First Turkiye
 http://88.212.7.14/live/bbc_first/index.m3u8
 #EXTINF:-1 tvg-name="Celeb TV UK" group-title="Entertainment" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png",Celeb TV UK
@@ -1524,12 +1532,14 @@ https://amg00426-lds-amg00426c15-samsung-nz-3685.playouts.now.amagi.tv/playlist.
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #EXTINF:-1 tvg-name="E4" group-title="Entertainment" tvg-logo="https://i.imgur.com/22MfjF4.png",E4
 http://94.130.33.171:8089/27/index.m3u8
+#EXTINF:-1 tvg-name="ITV Quiz" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/The_official_ITV_Quiz_logo.svg/960px-The_official_ITV_Quiz_logo.svg.png",ITV Quiz
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 #EXTINF:-1 tvg-name="ITV3" group-title="Entertainment" tvg-logo="https://i.imgur.com/JuyM2z5.png",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:-1 tvg-name="ITV3" group-title="Entertainment" tvg-logo="https://i.imgur.com/JuyM2z5.png",ITV3
 http://94.130.33.171:8089/24/index.m3u8
-#EXTINF:-1 tvg-name="More4" group-title="Entertainment" tvg-logo="https://i.imgur.com/cx5YcAU.png",More4
-http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-name="More4 HD" group-title="Entertainment" tvg-logo="https://i.imgur.com/cx5YcAU.png",More4 HD
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
 #EXTINF:-1 tvg-name="Most Haunted" group-title="Entertainment" tvg-logo="https://i.imgur.com/hTDvXxZ.png",Most Haunted
 https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8
 #EXTINF:-1 tvg-name="Most Haunted" group-title="Entertainment" tvg-logo="https://i.imgur.com/hTDvXxZ.png",Most Haunted
@@ -1552,20 +1562,20 @@ https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
 https://jmp2.uk/plu-64c109735dc1660008a4a2dc.m3u8
 #EXTINF:-1 tvg-name="Top Gear" group-title="Entertainment" tvg-logo="https://i.imgur.com/S6Su6QH.png",Top Gear
 https://jmp2.uk/plu-620234d766314700075cac86.m3u8
-#EXTINF:-1 tvg-name="True Crime" group-title="Entertainment" tvg-logo="https://i.imgur.com/LK2NFst.png",True Crime
-http://94.130.33.171:8089/49/index.m3u8
 #EXTINF:-1 tvg-name="True Crime UK" group-title="Entertainment" tvg-logo="https://i.imgur.com/LK2NFst.png",True Crime UK
 https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8
 #EXTINF:-1 tvg-name="True Crime UK" group-title="Entertainment" tvg-logo="https://i.imgur.com/LK2NFst.png",True Crime UK
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-name="U&Drama" group-title="Entertainment" tvg-logo="https://i.imgur.com/cGBJx59.png",U&Drama
-http://94.130.33.171:8089/61/index.m3u8
+#EXTINF:-1 tvg-name="U&Alibi" group-title="Entertainment" tvg-logo="https://i.imgur.com/uazjv8g.png",U&Alibi
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
+#EXTINF:-1 tvg-name="U&Gold" group-title="Entertainment" tvg-logo="https://i.imgur.com/SUwg1sn.png",U&Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Epic Drama Czechia" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama Czechia
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viasat Epic Drama Romania" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama Romania
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
-#EXTINF:-1 tvg-name="Viasat Epic Drama Romania" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama Romania
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
+#EXTINF:-1 tvg-name="Viasat Epic Drama Ukraine" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",Viasat Epic Drama Ukraine
+http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 tvg-name="Zee One" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",Zee One
 https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8
 #EXTINF:-1 tvg-name="Zee One" group-title="Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",Zee One
@@ -2134,6 +2144,8 @@ https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8
 https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8
 #EXTINF:-1 tvg-name="Pluto TV True Crime" group-title="Entertainment" tvg-logo="https://i.imgur.com/lNfaxiv.png",Pluto TV True Crime
 https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8
+#EXTINF:-1 tvg-name="Pop" group-title="Entertainment" tvg-logo="https://i.imgur.com/XySNnh0.png",Pop
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
 #EXTINF:-1 tvg-name="Rakuten VIKI" group-title="Entertainment" tvg-logo="https://i.imgur.com/pbyd1g2.png",Rakuten VIKI
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Revry LatinX" group-title="Entertainment" tvg-logo="https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676133370_91639_20154.png",Revry LatinX
@@ -2415,12 +2427,8 @@ http://103.213.31.109:90/BollywoodHD/playlist.m3u8
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-name="SkyShowtime 1" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
-#EXTINF:-1 tvg-name="SkyShowtime 1" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",SkyShowtime 1
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
 #EXTINF:-1 tvg-name="SkyShowtime 2" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",SkyShowtime 2
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm
-#EXTINF:-1 tvg-name="SkyShowtime 2" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",SkyShowtime 2
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
 #EXTINF:-1 tvg-name="Viasat Kino" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",Viasat Kino
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Kino" group-title="Movies" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",Viasat Kino
@@ -2537,6 +2545,8 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTINF:-1 tvg-name="AMC Europe Romania" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",AMC Europe Romania
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
+#EXTINF:-1 tvg-name="Film4 HD" group-title="Movies" tvg-logo="https://i.imgur.com/MTSgoGI.png",Film4 HD
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
 #EXTINF:-1 tvg-name="Great! Movies" group-title="Movies" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",Great! Movies
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-name="Great! Romance" group-title="Movies" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",Great! Romance
@@ -2880,8 +2890,6 @@ http://185.227.34.179:8080/jimjam/index.m3u8
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 tvg-name="Disney Junior" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Junior
 https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
-#EXTINF:-1 tvg-name="JimJam" group-title="Kids" tvg-logo="https://i.imgur.com/ODhkYyx.png",JimJam
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
 #EXTINF:-1 tvg-name="Minimax" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg",Minimax
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
 #EXTINF:-1 tvg-name="Nick Jr." group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick Jr.
@@ -2988,8 +2996,6 @@ https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86
 http://41.180.140.146:4202/bysid/6972
 #EXTINF:-1 tvg-name="CBeebies Asia Vietnam" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/CBeebies_2023.svg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=original",CBeebies Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.3.200:11122
-#EXTINF:-1 tvg-name="Disney Channel EMEA" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",Disney Channel EMEA
-http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-name="JimJam MEA" group-title="Kids" tvg-logo="https://i.imgur.com/ODhkYyx.png",JimJam MEA
 http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 #EXTINF:-1 tvg-name="Moonbug Kids" group-title="Kids" tvg-logo="https://i.imgur.com/auecTS3.png",Moonbug Kids
@@ -3008,8 +3014,6 @@ https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8
 https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Kids" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
-#EXTINF:-1 tvg-name="Sky Kids" group-title="Kids" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",Sky Kids
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-name="Teletubbies" group-title="Kids" tvg-logo="https://i.imgur.com/J9iWjWL.png",Teletubbies
 https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8
 #EXTINF:-1 tvg-name="Teletubbies" group-title="Kids" tvg-logo="https://i.imgur.com/J9iWjWL.png",Teletubbies
@@ -3060,6 +3064,8 @@ https://brat-samsung-us.amagi.tv/playlist.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 #EXTINF:-1 tvg-name="Cartoon Cartoons" group-title="Kids" tvg-logo="https://cartooncartoons.thatsoretro.com/logo",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network
+http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network Latin America Brazil" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network Latin America Brazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network Latin America Brazil" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network Latin America Brazil
@@ -3084,10 +3090,16 @@ https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia" group-title="Kids" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",Discovery Kids Latin America Colombia
 http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel
+https://sxcce.dpdns.org/live/31962.m3u8
 #EXTINF:-1 tvg-name="Disney Junior" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Junior
 http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
+#EXTINF:-1 tvg-name="Disney Junior" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Junior
+https://sxcce.dpdns.org/live/31956.m3u8
 #EXTINF:-1 tvg-name="Disney XD" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",Disney XD
 http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+#EXTINF:-1 tvg-name="Disney XD" group-title="Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",Disney XD
+https://sxcce.dpdns.org/live/31957.m3u8
 #EXTINF:-1 tvg-name="Dora TV" group-title="Kids" tvg-logo="https://i.imgur.com/zJuSbmU.png",Dora TV
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 #EXTINF:-1 tvg-name="DreamWorks Channel Asia" group-title="Kids" tvg-logo="https://i.imgur.com/mZnH8ep.png",DreamWorks Channel Asia
@@ -3314,6 +3326,8 @@ http://213.91.179.28:8000/play/a03r
 #EXTINF:-1 tvg-name="National Geographic" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
 http://213.91.179.28:8000/play/a0ct
 #EXTINF:-1 tvg-name="Love Nature" group-title="Documentary" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
+#EXTINF:-1 tvg-name="Love Nature" group-title="Documentary" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",Love Nature
 https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-name="Love Nature HD" group-title="Documentary" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",Love Nature HD
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
@@ -3393,8 +3407,6 @@ http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
 http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-name="DocuBox" group-title="Documentary" tvg-logo="https://i.imgur.com/pX4U9OG.png",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="DocuBox Romania" group-title="Documentary" tvg-logo="https://i.imgur.com/pX4U9OG.png",DocuBox Romania
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
 #EXTINF:-1 tvg-name="InWild" group-title="Documentary" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",InWild
 https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-name="INWILD" group-title="Documentary" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png",INWILD
@@ -3405,14 +3417,12 @@ https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
 #EXTINF:-1 tvg-name="National Geographic" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-#EXTINF:-1 tvg-name="National Geographic HD" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
-#EXTINF:-1 tvg-name="Viasat Explore HD" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",Viasat Explore HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
-#EXTINF:-1 tvg-name="Viasat History HD" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",Viasat History HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
-#EXTINF:-1 tvg-name="Viasat Nature HD" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",Viasat Nature HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
+#EXTINF:-1 tvg-name="Viasat Explore" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",Viasat Explore
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
+#EXTINF:-1 tvg-name="Viasat History" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",Viasat History
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
+#EXTINF:-1 tvg-name="Viasat Nature" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",Viasat Nature
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
 #EXTINF:-1 tvg-name="RT Documentary Russian" group-title="Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png",RT Documentary Russian
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-name="RT Documentary Russian" group-title="Documentary" tvg-logo="https://i.imgur.com/aeu5zIC.png",RT Documentary Russian
@@ -3433,12 +3443,10 @@ https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
-#EXTINF:-1 tvg-name="Animal Planet Europe Romania" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet Europe Romania
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
+#EXTINF:-1 tvg-name="BBC Earth" group-title="Documentary" tvg-logo="https://i.imgur.com/nGSsUd4.png",BBC Earth
+https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
 #EXTINF:-1 tvg-name="BBC Earth Romania" group-title="Documentary" tvg-logo="https://i.imgur.com/nGSsUd4.png",BBC Earth Romania
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
-#EXTINF:-1 tvg-name="BBC Earth Romania HD" group-title="Documentary" tvg-logo="https://i.imgur.com/nGSsUd4.png",BBC Earth Romania HD
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174
 #EXTINF:-1 tvg-name="BBC Earth Turkiye" group-title="Documentary" tvg-logo="https://i.imgur.com/nGSsUd4.png",BBC Earth Turkiye
 https://one.st23.lol/hls/bbc/index.m3u8
 #EXTINF:-1 tvg-name="BBC Four" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",BBC Four
@@ -3453,6 +3461,12 @@ https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="History Hit" group-title="Documentary" tvg-logo="https://i.imgur.com/ulHoqlP.png",History Hit
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild HD" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild HD
+http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
+#EXTINF:-1 tvg-name="Sky History" group-title="Documentary" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1875.png",Sky History
+http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
+#EXTINF:-1 tvg-name="Sky Nature" group-title="Documentary" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1194.png",Sky Nature
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 #EXTINF:-1 tvg-name="American Heroes Channel" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" group-title="Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",Animal Planet
@@ -3851,8 +3865,6 @@ https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
 #EXTINF:-1 tvg-name="Scorch TV" group-title="Music" tvg-logo="https://i.imgur.com/CNszwj1.png",Scorch TV
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Happy Radio TV" group-title="Music" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio TV
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
-#EXTINF:-1 tvg-name="Happy Radio TV" group-title="Music" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio TV
 https://tv.happyradio.fm/live/index.m3u8
 #EXTINF:-1 tvg-name="ACW UG TV" group-title="Music" tvg-logo="https://i.imgur.com/8pzEmcJ.jpeg",ACW UG TV
 https://live.acwugtv.com/hls/stream.m3u8
@@ -3932,10 +3944,14 @@ https://livestream.liveone.com/lc1/p1.m3u8
 https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 #EXTINF:-1 tvg-name="MTV Biggest Pop" group-title="Music" tvg-logo="https://i.imgur.com/AOaZmlS.png",MTV Biggest Pop
 https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-name="MTV Classic" group-title="Music" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",MTV Classic
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
 #EXTINF:-1 tvg-name="MTV Flow Latino" group-title="Music" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",MTV Flow Latino
 https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8
 #EXTINF:-1 tvg-name="MTV Live" group-title="Music" tvg-logo="https://i.imgur.com/3UByLqb.png",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-name="MTV Live HD" group-title="Music" tvg-logo="https://i.imgur.com/3UByLqb.png",MTV Live HD
+http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
 #EXTINF:-1 tvg-name="MTV Spankin' New" group-title="Music" tvg-logo="https://i.imgur.com/thbvJd1.png",MTV Spankin' New
 https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
 #EXTINF:-1 tvg-name="MTV Spankin’ New" group-title="Music" tvg-logo="https://i.imgur.com/thbvJd1.png",MTV Spankin’ New
@@ -4002,6 +4018,8 @@ https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-name="VH1" group-title="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-name="VH1" group-title="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",VH1
+http://85.237.89.70:9590/uk-s/VH1/index.m3u8
 #EXTINF:-1 tvg-name="Video Mix TV" group-title="Music" tvg-logo="https://i.imgur.com/nyLrIPP.png",Video Mix TV
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 #EXTINF:-1 tvg-name="WVCU-LP Concord University Radio The Cure 97.7" group-title="Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0f/WVCU-LP_2015.PNG",WVCU-LP Concord University Radio The Cure 97.7
@@ -4291,6 +4309,8 @@ https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8
 https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8
 #EXTINF:-1 tvg-name="Til Middag Hos" group-title="Cooking" tvg-logo="https://images.pluto.tv/channels/61c1a05ef30f5d0007e562f3/colorLogoPNG.png",Til Middag Hos
 https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8
+#EXTINF:-1 tvg-name="Food Network" group-title="Cooking" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network
+http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
 #EXTINF:-1 tvg-name="Master Chefs Academy TV" group-title="Cooking" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",Master Chefs Academy TV
 https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
 #EXTINF:-1 tvg-name="America's Test Kitchen" group-title="Cooking" tvg-logo="https://i.imgur.com/prMkTsZ.png",America's Test Kitchen
@@ -4689,8 +4709,6 @@ http://185.9.2.18/chid_347/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Huda TV" group-title="Other" tvg-logo="https://i.imgur.com/1UUjU26.png",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 tvg-name="ERi-TV 1" group-title="Other" tvg-logo="https://i.imgur.com/bTR0Huw.png",ERi-TV 1
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-name="TVE Internacional Europe" group-title="Other" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png",TVE Internacional Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="FashionTV Secrets" group-title="Other" tvg-logo="https://i.ibb.co/fVGJyCC8/w512.png",FashionTV Secrets
@@ -4875,8 +4893,6 @@ https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
 https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
 #EXTINF:-1 tvg-name="Zainabia Channel" group-title="Other",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
-#EXTINF:-1 tvg-name="Afaq TV" group-title="Other" tvg-logo="https://i.imgur.com/t7CaTu3.png",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein TV3 English" group-title="Other" tvg-logo="https://i.imgur.com/emQRHQZ.png",Imam Hussein TV3 English
 http://en.imamhossaintv.com/live/ih3.m3u8
 #EXTINF:-1 tvg-name="Imam Hussein TV3 English" group-title="Other" tvg-logo="https://i.imgur.com/emQRHQZ.png",Imam Hussein TV3 English
@@ -5473,8 +5489,6 @@ https://cdn.pishow.tv/ott/live/1391/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-name="GOD TV Asia" group-title="Other" tvg-logo="https://i.imgur.com/oxdM3gm.png",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-#EXTINF:-1 tvg-name="GREAT! tv" group-title="Other" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4266.png",GREAT! tv
-http://94.130.33.171:8089/60/index.m3u8
 #EXTINF:-1 tvg-name="Hala London" group-title="Other" tvg-logo="https://i.imgur.com/bM4VZDH.png",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 tvg-name="Hobby Maker" group-title="Other" tvg-logo="https://i.imgur.com/VWHp5Tl.png",Hobby Maker
@@ -5501,8 +5515,6 @@ http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 http://94.130.33.171:8089/23/index.m3u8
 #EXTINF:-1 tvg-name="ITV4" group-title="Other" tvg-logo="https://i.imgur.com/DYI4IA2.png",ITV4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
-#EXTINF:-1 tvg-name="ITV4" group-title="Other" tvg-logo="https://i.imgur.com/DYI4IA2.png",ITV4
-http://94.130.33.171:8089/25/index.m3u8
 #EXTINF:-1 tvg-name="KICC TV" group-title="Other" tvg-logo="https://i.imgur.com/4kU1VNx.png",KICC TV
 https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
 #EXTINF:-1 tvg-name="KICC TV" group-title="Other" tvg-logo="https://i.imgur.com/4kU1VNx.png",KICC TV
@@ -5547,6 +5559,8 @@ https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlis
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
 #EXTINF:-1 tvg-name="Pop" group-title="Other" tvg-logo="https://i.imgur.com/fGUlCY3.png",Pop
 https://rakutenaa-narrative-popkids-rakuten-uwrx0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-narrative-popkids-rakuten/cb553d1e726c648b9dd43e6fd4ef41a8dd2406fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9512a7d127f8adaf471d89c1617b2c11f5d7fe021414efc0e14d025522288a93c019738b3761d5cb95c3a1862cff90bfc7000c7800bda62218ba4dd7c387c0c5e820c5feda643a6fde90e43d038a4e21e1bc72560ddbc139d9773efd59202cd16e92aac50bfa1cabad21aadbcb032fd14dd370656367897944694cc53a4dfe80353f472204f1251f4a69da43f56e146474fc7fac5a9179979aa99378e646de16ae84e8023b578be1ba2e043a9a3bce04b454be2ae1f3575a4e1f9d9f9617ee437fda0a489212d9fbb4d2814cb20dc202a6e94adca40d2931095ec51efde68192bff9c448996b7979dd4e728892e90879ee03c465d5c16169062a19563cf2cd36c97c2122f5b5845aa9f27a0ecbb5b3e3836ecef5fd00024bdde9d8adc0b04d3651a489a06b33f54359b6436078f5cf89e2f53992a0b9c302fc450308945f4ac5e93cdbfb45663e584bf28906eeba635d6f314a06e396616aae2292d20261ec7eb64574513aa44e0c0f5f3631f09e885a594a6016f5661420a56d9888f719f9dff390d1fc521600a30431390078e39885904022b994b9ef85e25d44b7928b7f272595c35959ae58584d39a14ec25afa592382b286667b8250c256becbb8c52f84a22141d5b891d6145b21f000a80e7c8e18abf69cf915ba937700666c9f1034e1b2001097acac13a8f06b3ca48efca9a0498bdd4431ff856d300148defd869eee482c270029fae521515feb940e25603e225fd08d2ae1aaab15115232e545efd8d5bf14bbcd18ef8229e5ecb25672ab220ebc6a6d9b86752f4ae4b232336570271567a297ecbb0a4670f76a2ae26ed48f2ee5bbd541a243a4584c26a2887ec64239f3a7074a0aedfb4aecb1715cd61e67ccc7371c03d6907c0ee69b0f9d883fb837c6b10d5b7b249a99e9f88c8c2c25418610861c2930f0f0db24bf18814deb80e79fdb69ffcca6be51c8852ad8da527f033b2912e6cc4e09cfae848105a4a45c3c2f8f407deb21e370619b1f74f3bad84dda775fcebb23e2bfa5ac186264c8c1b507ec78dfc25e90a99c7180bc6a64a50e45513e0d6a7213fe905f301157cd3faa04d2dc8e22eb26cbadbce2e6dad293fc5667f408d5db4ae926a7cd3a4305552d93c218772b0e2886d75618b975f14125c1f340ed64b7d0dc51f498433bbc5c0924c01ab28a83e1eef608ae37e86912dccd2e5d08fc711448ed52e34d33ec6009a02c9fcaedd198572488b49b23b40a9f6fddde9fbe596e6f63f7839b766be2be957b8e78ab0540f2b5bff2e1a6b0bd53cc42a3f72b5e174c1866c49a7f8d626e2237564233511ec30b5bd12696402a8c75cbcfc4b43404d12c9e22f86329d642aa27656ba1368333e367360a5b6ec3aff08fd5690c65e29c0a4bc8307c68d1effbfa7d79b680fe373076f79bc96aeb0f16014fbb5a8b01449a2ca44b232541c0aa3fb837632e3e40502d987ac55989d42a639172b4ef3ad8f13ec5ea313cb7e7efb1af2de6c4c97c976583a812ca9df7c459949ff0a01e56684406dd91d6753563d867ac7580b602df17283f8fc1a4e748501c96a683cbbe3fe8da83f57220d440f54051271ce412dc5192c4bea132f9b368dc28fec6585ee428d299dfdb38d1521d8c5f0c5922e892fe19290d28ce7b0ae685d481cc8b3c606a42905c4fd69b10cf3fe3406ec17a28b7387405e60c7060763cb9661176182a37d8deb4fb16b8b1ebafa88e1cd6fc8dbb5022bbe5407f552c22990723e574fcd60ad882b27e3aee91ba46d4ef0e5a9bbc4fe41e5f3c126db4da0c79ab0a805aad763294685386e1b742329ec749c3f0e907ef142f95da37d23fb268f455e31e5a99e61f1e35b38447e03d75a92772652d22229293040d7c538a6de867c4771221a55e6da1bd1114dbb225451968722e9d6f7619553d59eb5f650295a7b34fd71385575d06b6f5d16bca7f5c7033bc63aca1e0ab39093e9790a218b9b58bb910461c1f1c626f73dd57de405a670124f089d5d571cbd176d3e631d7e739c4b27ef8ca396a52e2c6364b0cb38015abbf0a149bf386d7a45138130513026/17/1920x1080_5903040/index.m3u8
+#EXTINF:-1 tvg-name="Quest Red" group-title="Other" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/400/160/skychb2411.png",Quest Red
+http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8
 #EXTINF:-1 tvg-name="QVC UK" group-title="Other" tvg-logo="https://i.imgur.com/6TWUVrh.png",QVC UK
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 tvg-name="QVC UK Beauty" group-title="Other" tvg-logo="https://i.imgur.com/ZBHtqk1.png",QVC UK Beauty
@@ -5561,18 +5575,16 @@ https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="Real Wild" group-title="Other" tvg-logo="https://i.imgur.com/T9HHmAO.png",Real Wild
 https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Really" group-title="Other" tvg-logo="https://i.imgur.com/lY5sFgo.png",Really
-http://94.130.33.171:8089/55/index.m3u8
 #EXTINF:-1 tvg-name="Revelation TV" group-title="Other" tvg-logo="https://i.imgur.com/j5VwGmL.png",Revelation TV
 https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
+#EXTINF:-1 tvg-name="S4C HD" group-title="Other" tvg-logo="https://i.imgur.com/vrcbnBv.png",S4C HD
+http://85.237.89.70:9590/uk-s/S4C/index.m3u8
 #EXTINF:-1 tvg-name="Safeer TV" group-title="Other" tvg-logo="https://image.roku.com/developer_channels/prod/8389e15af8fe49ac7c36d201c24ebf62fbe5b22897c2879ca26ae936e0ed308d.png",Safeer TV
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Sangat TV" group-title="Other" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c3/Sangat_TV_logo.png",Sangat TV
 https://mumt06.tangotv.in/qYyB8fXVSANGATTV/index.m3u8
-#EXTINF:-1 tvg-name="Sky Arts" group-title="Other" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png",Sky Arts
-http://94.130.33.171:8089/20/index.m3u8
-#EXTINF:-1 tvg-name="Sky Mix" group-title="Other" tvg-logo="https://i.imgur.com/hHEz5rq.png",Sky Mix
-http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sci-Fi" group-title="Other" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/100/40/skychb2505.png",Sky Sci-Fi
+http://85.237.89.70:9590/uk-s/SYFY/index.m3u8
 #EXTINF:-1 tvg-name="Spark TV" group-title="Other" tvg-logo="https://i.imgur.com/svc98Kg.png",Spark TV
 https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="TalkTV" group-title="Other" tvg-logo="https://i.imgur.com/KxHWpQB.png",TalkTV
@@ -5584,17 +5596,13 @@ https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.
 #EXTINF:-1 tvg-name="TJC" group-title="Other" tvg-logo="https://i.imgur.com/fk5rEje.png",TJC
 https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8
 #EXTINF:-1 tvg-name="TLC" group-title="Other" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
-http://94.130.33.171:8089/37/index.m3u8
+http://85.237.89.70:9590/uk-s/TLC/index.m3u8
 #EXTINF:-1 tvg-name="U&Eden" group-title="Other" tvg-logo="https://i.imgur.com/K1GKUug.png",U&Eden
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #EXTINF:-1 tvg-name="U&Eden" group-title="Other" tvg-logo="https://i.imgur.com/K1GKUug.png",U&Eden
 http://94.130.33.171:8089/45/index.m3u8
 #EXTINF:-1 tvg-name="U&W" group-title="Other" tvg-logo="https://i.imgur.com/puBkpGj.png",U&W
-http://94.130.33.171:8089/30/index.m3u8
-#EXTINF:-1 tvg-name="U&W" group-title="Other" tvg-logo="https://i.imgur.com/puBkpGj.png",U&W
 http://94.130.33.171:8089/46/index.m3u8
-#EXTINF:-1 tvg-name="U&Yesterday" group-title="Other" tvg-logo="https://i.imgur.com/r3pqSHl.png",U&Yesterday
-http://94.130.33.171:8089/44/index.m3u8
 #EXTINF:-1 tvg-name="30A Darcizzle Offshore" group-title="Other" tvg-logo="https://i.imgur.com/Q4l2uao.png",30A Darcizzle Offshore
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-name="30A Luxe Life Discovered" group-title="Other" tvg-logo="https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg",30A Luxe Life Discovered
@@ -6409,6 +6417,8 @@ https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
 https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8
 #EXTINF:-1 tvg-name="Rainbow Ruby" group-title="Other" tvg-logo="https://i.imgur.com/eHNU2OQ.png",Rainbow Ruby
 https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-name="RAINPORT" group-title="Other" tvg-logo="https://r7ai.xyz/rainport/tv/logo.png",RAINPORT
+https://r7ai.xyz/rainport/live.m3u8
 #EXTINF:-1 tvg-name="Rancho Cucamonga RCTV3 (Rancho Cucamonga CA)" group-title="Other" tvg-logo="https://i.imgur.com/TvFKG35.png",Rancho Cucamonga RCTV3 (Rancho Cucamonga CA)
 https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-name="Real Life Network" group-title="Other" tvg-logo="https://i.imgur.com/spffjYg.png",Real Life Network
@@ -6617,6 +6627,8 @@ https://streaming.onnethn.com/TLC/playlist.m3u8
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/cb165faa-41c9-42ad-83ee-ad5ca9fb927c.m3u8
 #EXTINF:-1 tvg-name="TLN Media San Francisco" group-title="Other",TLN Media San Francisco
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76b71c17.m3u8
+#EXTINF:-1 tvg-name="TNT" group-title="Other" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 #EXTINF:-1 tvg-name="True Crime Now" group-title="Other" tvg-logo="https://i.imgur.com/Y6Hix17.png",True Crime Now
 https://amg00376-magellan-amg00376c12-samsung-au-1725.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowaunzin-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-name="True Crime Now" group-title="Other" tvg-logo="https://i.imgur.com/Y6Hix17.png",True Crime Now
